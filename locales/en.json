@@ -41,5 +41,10 @@
     "conditional_items": "Conditional Items",
     "no_data": "No manifest data",
     "search": "Search...",
-    "search_all": "Search all items..."
+    "search_all": "Search all items...",
+    "tooltips": {
+        "catalog_graph": "Munki catalog usage as a pie chart.",
+        "self_service": "Shows self-service manifest information across all clients. Each entry displays the client name and manifest information.",
+        "included_manifests": "Munki manifest assignment distribution."
+    }
 }
